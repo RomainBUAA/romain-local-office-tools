@@ -2,7 +2,7 @@
 
 > **100% 浏览器本地内存解析，文件绝不上传至任何服务器，支持断网（关 Wi-Fi / 飞行模式）运行。**
 
-面向日常财务报销、行政汇总、运营对账与表格排错场景，提供两款免安装、开箱即用的浏览器端离线办公工具：
+面向日常财务报销、行政汇总、运营对账、合同批处理与表格排错场景，提供四款免安装、开箱即用的浏览器端离线办公工具（及 14 篇中文高频痛点速查指南）：
 
 ---
 
@@ -10,8 +10,10 @@
 
 | 工具 | 核心场景 | 支持格式 | 10 秒在线试玩入口 |
 |---|---|---|---|
-| **数电发票报销汇总工具** | 批量提取发票号码、开票日期、购销双方、金额、税额与价税合计，自动标红重复发票，一键导出报销表 | `.xml` / `.ofd` / `.pdf`（非扫描文本层） | 👉 https://tools.romain-ai.com/tools/invoice-excel/ |
-| **Excel 清洗与公式报错排查工具** | 全工作表扫描 `#REF! / #N/A / #VALUE! / #DIV/0! / #NAME? / #NUM!` 错误定位与中文修复建议；一键清洗隐形空格（含 NBSP）、日期、手机号，按主键去重并合并多表 | `.xlsx` / `.xls` / `.csv` | 👉 https://tools.romain-ai.com/tools/excel-cleaner/ |
+| **Tool 1：数电发票报销汇总工具** | 批量提取发票号码、开票日期、购销双方、金额、税额与价税合计，自动标红重复发票，一键导出报销表 | `.xml` / `.ofd` / `.pdf`（非扫描文本层） | 👉 https://tools.romain-ai.com/tools/invoice-excel/ |
+| **Tool 2：Excel 清洗与公式报错排查工具** | 全工作表扫描 `#REF! / #N/A / #VALUE! / #DIV/0! / #NAME? / #NUM!` 错误定位与中文修复建议；一键清洗隐形空格（含 NBSP）、日期、手机号，按主键去重并合并多表 | `.xlsx` / `.xls` / `.csv` | 👉 https://tools.romain-ai.com/tools/excel-cleaner/ |
+| **Tool 3：微信/支付宝/银行账单合并对账工具** | 本地解析微信/支付宝 CSV（含 GBK）与银行流水 XLSX，统一时间与收支正负、按流水号去重、关键词自动分类、标出异常大额，一键导出多 Sheet 标准对账表 | `.csv` / `.xlsx` | 👉 https://tools.romain-ai.com/tools/bill-reconcile/ |
+| **Tool 4：PDF 本地批处理工具箱** | 纯浏览器本地批量合并、按页码/每 N 页拆分打包、中英文透明水印、文本层表格提取导出 Excel，零上传服务器 | `.pdf` | 👉 https://tools.romain-ai.com/tools/pdf-toolbox/ |
 
 ### 如何 10 秒亲自验证「真的不上传文件」？
 1. 在浏览器打开上面任意工具链接并等待页面加载完成；
@@ -61,9 +63,34 @@
 
 ---
 
-## 五、相关链接
+## 五、中文高频痛点速查指南（14 篇全离线实操）
+
+| 分类 | 指南 | 一句话 | 链接 |
+|---|---|---|---|
+| 索引 | 全部 14 篇中文指南 | 一页找齐发票 / Excel / 账单 / PDF 四类离线做法 | https://tools.romain-ai.com/guides/index.html |
+| 发票转 Excel | 数电发票 XML 批量转 Excel：离线汇总报销表并自动去重 | 本地离线解析、按 20 位发票号码自动去重、14 列报销表导出 | https://tools.romain-ai.com/guides/shudian-fapiao-xml-to-excel.html |
+| 发票转 Excel | OFD 发票批量转 Excel：按发票号去重、离线导出报销表 | 20 位发票号码标重、价税合计双口径核对 | https://tools.romain-ai.com/guides/ofd-fapiao-batch-excel-dedup.html |
+| 发票转 Excel | PDF 电子发票抽取字段转 Excel：离线、先判文本层 | 先判断有无文本层，再本地离线解析去重导出 | https://tools.romain-ai.com/guides/pdf-fapiao-extract-to-excel-offline.html |
+| 发票转 Excel | 报销发票查重：按发票号码判重的 5 步离线做法 | 20 位发票号主键查重与双价税合计交叉验证 | https://tools.romain-ai.com/guides/fapiao-duplicate-check-reimbursement.html |
+| Excel 排错 | Excel VLOOKUP 出现 #N/A 怎么办：三步定位与修复 | 空格/类型不一致/区域未锁定位与中文修复建议 | https://tools.romain-ai.com/guides/excel-vlookup-na-error-fix.html |
+| Excel 排错 | Excel 公式报错大全：#REF! #DIV/0! #VALUE! #NAME? 修复顺序 | 全表扫描定位与安全修复顺序 | https://tools.romain-ai.com/guides/excel-formula-errors-div0-ref-value.html |
+| Excel 排错 | Excel 清洗不可见空格、日期、手机号 | 清理全角/NBSP/零宽字符与格式统一 | https://tools.romain-ai.com/guides/excel-clean-invisible-spaces-phones-dates.html |
+| Excel 排错 | Excel 多工作表合并去重：按表头对齐、保留来源表 | 多表按表头合并与联合主键去重 | https://tools.romain-ai.com/guides/excel-merge-multi-sheets-dedup-offline.html |
+| 账单对账 | 微信与支付宝账单合并成 Excel：本地离线去重与分类汇总 | 统一字段、流水号去重与分类汇总 | https://tools.romain-ai.com/guides/wechat-alipay-bill-merge-excel.html |
+| 账单对账 | 银行流水对账与去重：合并多账户流水、逐笔核对 | 多账户流水合并与主键差异核对 | https://tools.romain-ai.com/guides/bank-statement-reconcile-dedup-excel.html |
+| 账单对账 | 月度财务审核离线做法：发票、账单、流水合并对账 | 三组数对平全离线做法 | https://tools.romain-ai.com/guides/finance-monthly-bill-audit-offline.html |
+| PDF 离线处理 | PDF 合并拆分的在线工具都要上传？本地离线做法 | 断网也能用的按页拆分与合并 | https://tools.romain-ai.com/guides/pdf-merge-split-offline-no-upload.html |
+| PDF 离线处理 | PDF 批量加水印（不上传、不挡签名） | 中英文水印、透明度与位置本地设置 | https://tools.romain-ai.com/guides/pdf-add-watermark-offline-batch.html |
+| PDF 离线处理 | PDF 表格抽取到 Excel：本地离线、核对合计 | 先判文本层，按坐标对齐行列导出 Excel | https://tools.romain-ai.com/guides/pdf-extract-table-to-excel-offline.html |
+
+---
+
+## 六、相关链接
 
 - 工具主站：https://tools.romain-ai.com/
 - 数电发票本地汇总工具：https://tools.romain-ai.com/tools/invoice-excel/
 - Excel 清洗与公式排错工具：https://tools.romain-ai.com/tools/excel-cleaner/
+- 多渠道账单本地合并对账工具：https://tools.romain-ai.com/tools/bill-reconcile/
+- PDF 本地合并拆分水印提表工具：https://tools.romain-ai.com/tools/pdf-toolbox/
+- 14 篇中文离线办公指南库：https://tools.romain-ai.com/guides/index.html
 - 开源协议：MIT License（说明文档与规范）
